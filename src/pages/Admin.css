@@ -1,0 +1,77 @@
+/* Admin Page Styling */
+.admin-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  background: linear-gradient(135deg, #e0f7fa, #80deea);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.user-card {
+  background: #ffffffcc;
+  border-radius: 16px;
+  padding: 20px 30px;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 20px rgba(0, 150, 200, 0.2);
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.user-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #003344;
+}
+
+.user-role {
+  font-size: 0.9rem;
+  color: #007b8a;
+  text-transform: capitalize;
+}
+
+/* Buttons aligned perfectly */
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.action-buttons button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Two-tone gradient buttons */
+.edit-btn {
+  background: linear-gradient(90deg, #0288d1, #26c6da);
+}
+
+.delete-btn {
+  background: linear-gradient(90deg, #f44336, #e91e63);
+}
+
+.edit-btn:hover {
+  box-shadow: 0 0 10px rgba(38, 198, 218, 0.4);
+}
+
+.delete-btn:hover {
+  box-shadow: 0 0 10px rgba(233, 30, 99, 0.4);
+}
